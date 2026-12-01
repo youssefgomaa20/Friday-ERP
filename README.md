@@ -20,6 +20,7 @@ Bilingual (Arabic / English) ERP system for wholesale and retail companies: invo
 - 🔒 Security Features
 - 📂 Folder Structure
 - 🧪 Testing
+- Screenshots
 - 🗺️ Future Improvements
 - 👥 Contributors
 
@@ -182,6 +183,198 @@ python tests/test_erp_full.py
 ```
 
 Tests run on temporary copies of the database. Note: the test scripts currently contain a hardcoded Windows path (`F:\company-system`) and expect an existing `data/company.db`. Edit `ROOT` at the top of each test file and start the app once so the database exists.
+
+---
+
+# Screenshots
+
+All screenshots use synthetic demo data.
+
+### Login
+
+*Sign-in screen with an Admin and Employee role picker.*
+
+![Login](screenshots/01-login.png)
+
+### Dashboard
+
+*Sales, profit, stock and debt overview with charts, shown in the dark theme.*
+
+![Dashboard](screenshots/02-dashboard.png)
+
+### Dashboard (Light Theme)
+
+*The same dashboard in the light theme.*
+
+![Dashboard (Light Theme)](screenshots/03-dashboard-light.png)
+
+### Dashboard (Arabic)
+
+*The dashboard in Arabic with right-to-left layout.*
+
+![Dashboard (Arabic)](screenshots/04-dashboard-arabic.png)
+
+### Quick Sale (POS)
+
+*Quick sale screen with a product grid showing stock, a cart, payment method and a Complete sale button.*
+
+![Quick Sale (POS)](screenshots/05-quick-sale-pos.png)
+
+### New Sales Invoice
+
+*New sales invoice form with client, price type, item lines, discount, tax, paid amount and totals.*
+
+![New Sales Invoice](screenshots/06-new-sales-invoice.png)
+
+### Invoices
+
+*Invoice list with sales and purchase filters, status, totals, paid and remaining amounts.*
+
+![Invoices](screenshots/07-invoices.png)
+
+### Invoice Details
+
+*One finalized invoice with invoice and customer information, payment status and a printable layout with QR code.*
+
+![Invoice Details](screenshots/08-invoice-details.png)
+
+### Products and Inventory
+
+*Product cards with category, unit, retail price, stock and low-stock flags.*
+
+![Products and Inventory](screenshots/09-products-inventory.png)
+
+### Product Details
+
+*Product details with cost, retail and wholesale price, stock level, barcode and QR code.*
+
+![Product Details](screenshots/10-product-details.png)
+
+### Clients
+
+*Client list with wholesale or retail type, phone numbers and outstanding debt.*
+
+![Clients](screenshots/11-clients.png)
+
+### Client Profile (360)
+
+*Total purchases, order count, average order and outstanding balance, with quick actions.*
+
+![Client Profile (360)](screenshots/12-client-360.png)
+
+### Suppliers
+
+*Supplier list with company, phone and the amount owed to each supplier.*
+
+![Suppliers](screenshots/13-suppliers.png)
+
+### Debt Reminders
+
+*Overdue client debts, with channel status for WhatsApp, email and webhook.*
+
+![Debt Reminders](screenshots/14-debt-reminders.png)
+
+### Expenses
+
+*Expense entry form, current-month total and a list of expenses.*
+
+![Expenses](screenshots/15-expenses.png)
+
+### Tasks
+
+*Task management with a new-task form, completion counters and a Kanban board by status.*
+
+![Tasks](screenshots/16-tasks.png)
+
+### Employees
+
+*Employee list with job title, phone, monthly salary and total paid, plus a statement action.*
+
+![Employees](screenshots/17-employees.png)
+
+### Employee Performance
+
+*Monthly employee ranking with sales, invoices, collections, task completion, attendance and a performance score.*
+
+![Employee Performance](screenshots/18-employee-performance.png)
+
+### Reports
+
+*Reports for a chosen day, week or month: sales, gross profit, expenses, net profit, top products and top clients.*
+
+![Reports](screenshots/19-reports.png)
+
+### Analytics
+
+*Sales forecast, average daily sales and best sales day, with sales versus expenses and daily sales trend charts.*
+
+![Analytics](screenshots/20-analytics.png)
+
+### Users and Permissions
+
+*Add-user form with role and per-module permission checkboxes.*
+
+![Users and Permissions](screenshots/21-users-permissions.png)
+
+### Team Chat
+
+*Team chat with conversations, a group and announcement option, and message history.*
+
+![Team Chat](screenshots/22-team-chat.png)
+
+### Price Catalog
+
+*Product price catalog with search, category filters and prices.*
+
+![Price Catalog](screenshots/23-price-catalog.png)
+
+### Knowledge Base
+
+*Knowledge base with forms to publish articles and add categories, and a list of policies and procedures.*
+
+![Knowledge Base](screenshots/24-knowledge-base.png)
+
+### Attendance
+
+*Clock in and clock out, an attendance correction request form, and a log of working hours.*
+
+![Attendance](screenshots/25-attendance.png)
+
+### Shift Scheduling
+
+*Shift creation, shift assignment to employees and the list of defined shifts and assignments.*
+
+![Shift Scheduling](screenshots/26-shift-scheduling.png)
+
+### Goals and KPIs
+
+*Form to add monthly or quarterly goals, a goals and KPIs table and performance criteria by role.*
+
+![Goals and KPIs](screenshots/27-goals-kpis.png)
+
+### Employee Requests
+
+*Form to submit leave or salary-advance requests, with a list of requests and their review status.*
+
+![Employee Requests](screenshots/28-employee-requests.png)
+
+### Collections and Payments
+
+*List of payments collected from clients and paid to suppliers, with actions to collect from a client or pay a supplier.*
+
+![Collections and Payments](screenshots/29-collections-payments.png)
+
+### Trash Bin
+
+*Deleted records with module, type, who deleted them and when, with Restore and Permanent Delete actions.*
+
+![Trash Bin](screenshots/30-trash-bin.png)
+
+### Undo and Recovery Center
+
+*Operation history with time, user, record and status, each with Undo and Details actions.*
+
+![Undo and Recovery Center](screenshots/31-undo-recovery.png)
 
 ---
 
