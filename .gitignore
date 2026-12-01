@@ -1,0 +1,12 @@
+.env
+data/
+logs/
+_backups/
+_e2e_tmp/
+diag_*/
+*.db
+*.db-wal
+*.db-shm
+.master.key
+__pycache__/
+*.pyc
