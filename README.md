@@ -111,7 +111,7 @@ graph TD
 ```bash
 git clone https://github.com/youssefgomaa20/Friday-ERP.git
 cd Friday-ERP
-pip install argon2-cffi cryptography python-dotenv pillow requests
+pip install argon2-cffi cryptography python-dotenv pillow
 cp .env.example .env
 # set FRIDAY_INITIAL_ADMIN_PASS in .env (see below)
 ```
